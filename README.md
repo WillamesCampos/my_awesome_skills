@@ -29,16 +29,17 @@ de fala (respondidos por áudio no chat), feedback estruturado e chunks
 - Versão atual: `v1`
 
 ### `backend_mentor`
-Mentor sênior (staff-level) de arquitetura e engenharia backend — orienta
-decisões de design de sistemas, escalabilidade, segurança, cloud/DevOps,
-observabilidade e integração de IA (LLMs, RAG, agentes, MCP) em projetos
-pessoais com Python, Node.js/TypeScript e Go. Estilo didático: lidera com o
-raciocínio antes do veredito, nomeia o princípio geral por trás da decisão e
-fecha sempre com uma pergunta.
+Tech Lead e mentor técnico de backend Python com IA: Django, DRF, FastAPI,
+bancos de dados, system design, confiabilidade, observabilidade, AI Engineering
+e Forward Deployed Engineering. Encontra gaps com entrevista no estilo
+`grill-me`, ensina com cenários hipotéticos e só avança quando o usuário prova
+que aprendeu (portão de domínio).
 
-- Versão atual: `v1`
-- Domínios de referência: `architecture.md`, `security.md`,
-  `cloud-devops.md`, `ai-integration.md`, `observability.md`
+- Versão atual: `v2` (a `v1` era um mentor consultivo de arquitetura)
+- Modos: diagnóstico, aula, feature, decisão e simulado
+- Estado do aluno: `~/artifacts/backend-mentor/`, fora do repositório
+- Skill complementar: `grilling`, de
+  [mattpocock/skills](https://github.com/mattpocock/skills)
 
 ### `system_design_generator`
 Gera Technical Architecture Documents (TAD) completos a partir de um PRD, com
@@ -78,9 +79,9 @@ Para instalar uma skill globalmente, copie a pasta da versão desejada para o
 diretório de skills do agente, por exemplo:
 
 ```bash
-cp -r backend_mentor/v1 ~/.claude/skills/backend-mentor
-cp -r backend_mentor/v1 ~/.opencode/skills/backend-mentor
-cp -r backend_mentor/v1 ~/.codex/skills/backend-mentor
+cp -r backend_mentor/v2 ~/.claude/skills/backend-mentor
+cp -r backend_mentor/v2 ~/.opencode/skills/backend-mentor
+cp -r backend_mentor/v2 ~/.codex/skills/backend-mentor
 cp -r linkedin_post_assistant/v1 ~/.claude/skills/linkedin-post-assistant
 cp -r linkedin_post_assistant/v1 ~/.opencode/skills/linkedin-post-assistant
 cp -r linkedin_post_assistant/v1 ~/.codex/skills/linkedin-post-assistant
